@@ -10,7 +10,7 @@ was written for it, and every company's website was checked before it was listed
 - **Source:** [Wikidata](https://www.wikidata.org), license [CC0 1.0](https://www.wikidata.org/wiki/Wikidata:Licensing)
 - **Taken:** names and official websites of organisations whose industry or field of work is artificial intelligence,
   plus headquarters city and country and founding year, matched by official website. Headquarters or founding year
-  appear on 1239 company pages.
+  appear on 1255 company pages.
 
 ## Lists on GitHub
 
@@ -19,26 +19,26 @@ many companies in this directory appear in that list.
 
 | List | License | Companies |
 | --- | --- | ---: |
-| [nowork-studio/awesome-ai-startups](https://github.com/nowork-studio/awesome-ai-startups) | [CC0 1.0](https://raw.githubusercontent.com/nowork-studio/awesome-ai-startups/HEAD/LICENSE) | 1340 |
+| [nowork-studio/awesome-ai-startups](https://github.com/nowork-studio/awesome-ai-startups) | [CC0 1.0](https://raw.githubusercontent.com/nowork-studio/awesome-ai-startups/HEAD/LICENSE) | 1349 |
 | [ai-for-developers/awesome-ai-coding-tools](https://github.com/ai-for-developers/awesome-ai-coding-tools) | [MIT](https://raw.githubusercontent.com/ai-for-developers/awesome-ai-coding-tools/HEAD/LICENSE) | 303 |
-| [ThibaultMardinli/voice-ai-space-community-list](https://github.com/ThibaultMardinli/voice-ai-space-community-list) | [Apache 2.0](https://raw.githubusercontent.com/ThibaultMardinli/voice-ai-space-community-list/HEAD/LICENSE) | 266 |
-| [eudk/awesome-ai-tools](https://github.com/eudk/awesome-ai-tools) | [CC0 1.0](https://raw.githubusercontent.com/eudk/awesome-ai-tools/HEAD/LICENSE) | 238 |
-| [mahseema/awesome-ai-tools](https://github.com/mahseema/awesome-ai-tools) | [MIT](https://raw.githubusercontent.com/mahseema/awesome-ai-tools/HEAD/LICENSE) | 219 |
-| [AlexChalakov/awesome-generative-ai-companies](https://github.com/AlexChalakov/awesome-generative-ai-companies) | [CC0 1.0](https://raw.githubusercontent.com/AlexChalakov/awesome-generative-ai-companies/HEAD/LICENSE) | 174 |
-| [filipecalegario/awesome-generative-ai](https://github.com/filipecalegario/awesome-generative-ai) | [CC0 1.0](https://raw.githubusercontent.com/filipecalegario/awesome-generative-ai/HEAD/LICENSE) | 154 |
-| [steven2358/awesome-generative-ai](https://github.com/steven2358/awesome-generative-ai) | [CC0 1.0](https://raw.githubusercontent.com/steven2358/awesome-generative-ai/HEAD/LICENSE) | 140 |
-| [natnew/Awesome-Generative-AI](https://github.com/natnew/Awesome-Generative-AI) | [MIT](https://raw.githubusercontent.com/natnew/Awesome-Generative-AI/HEAD/LICENSE) | 132 |
-| [csteinmetz1/ai-audio-startups](https://github.com/csteinmetz1/ai-audio-startups) | [Apache 2.0](https://raw.githubusercontent.com/csteinmetz1/ai-audio-startups/HEAD/LICENSE) | 114 |
-| [caramaschiHG/awesome-ai-agents-2026](https://github.com/caramaschiHG/awesome-ai-agents-2026) | [CC0 1.0](https://raw.githubusercontent.com/caramaschiHG/awesome-ai-agents-2026/HEAD/LICENSE) | 84 |
-| [balloch/awesome-robotics-ai-companies](https://github.com/balloch/awesome-robotics-ai-companies) | [CC0 1.0](https://raw.githubusercontent.com/balloch/awesome-robotics-ai-companies/HEAD/LICENSE) | 74 |
-| [felladrin/awesome-ai-web-search](https://github.com/felladrin/awesome-ai-web-search) | [CC0 1.0](https://raw.githubusercontent.com/felladrin/awesome-ai-web-search/HEAD/license.txt) | 71 |
-| [aolofsson/awesome-semiconductor-startups](https://github.com/aolofsson/awesome-semiconductor-startups) | [MIT](https://raw.githubusercontent.com/aolofsson/awesome-semiconductor-startups/HEAD/LICENSE) | 68 |
+| [ThibaultMardinli/voice-ai-space-community-list](https://github.com/ThibaultMardinli/voice-ai-space-community-list) | [Apache 2.0](https://raw.githubusercontent.com/ThibaultMardinli/voice-ai-space-community-list/HEAD/LICENSE) | 267 |
+| [eudk/awesome-ai-tools](https://github.com/eudk/awesome-ai-tools) | [CC0 1.0](https://raw.githubusercontent.com/eudk/awesome-ai-tools/HEAD/LICENSE) | 242 |
+| [mahseema/awesome-ai-tools](https://github.com/mahseema/awesome-ai-tools) | [MIT](https://raw.githubusercontent.com/mahseema/awesome-ai-tools/HEAD/LICENSE) | 222 |
+| [AlexChalakov/awesome-generative-ai-companies](https://github.com/AlexChalakov/awesome-generative-ai-companies) | [CC0 1.0](https://raw.githubusercontent.com/AlexChalakov/awesome-generative-ai-companies/HEAD/LICENSE) | 177 |
+| [filipecalegario/awesome-generative-ai](https://github.com/filipecalegario/awesome-generative-ai) | [CC0 1.0](https://raw.githubusercontent.com/filipecalegario/awesome-generative-ai/HEAD/LICENSE) | 155 |
+| [steven2358/awesome-generative-ai](https://github.com/steven2358/awesome-generative-ai) | [CC0 1.0](https://raw.githubusercontent.com/steven2358/awesome-generative-ai/HEAD/LICENSE) | 141 |
+| [natnew/Awesome-Generative-AI](https://github.com/natnew/Awesome-Generative-AI) | [MIT](https://raw.githubusercontent.com/natnew/Awesome-Generative-AI/HEAD/LICENSE) | 133 |
+| [csteinmetz1/ai-audio-startups](https://github.com/csteinmetz1/ai-audio-startups) | [Apache 2.0](https://raw.githubusercontent.com/csteinmetz1/ai-audio-startups/HEAD/LICENSE) | 115 |
+| [caramaschiHG/awesome-ai-agents-2026](https://github.com/caramaschiHG/awesome-ai-agents-2026) | [CC0 1.0](https://raw.githubusercontent.com/caramaschiHG/awesome-ai-agents-2026/HEAD/LICENSE) | 85 |
+| [balloch/awesome-robotics-ai-companies](https://github.com/balloch/awesome-robotics-ai-companies) | [CC0 1.0](https://raw.githubusercontent.com/balloch/awesome-robotics-ai-companies/HEAD/LICENSE) | 75 |
+| [felladrin/awesome-ai-web-search](https://github.com/felladrin/awesome-ai-web-search) | [CC0 1.0](https://raw.githubusercontent.com/felladrin/awesome-ai-web-search/HEAD/license.txt) | 73 |
+| [aolofsson/awesome-semiconductor-startups](https://github.com/aolofsson/awesome-semiconductor-startups) | [MIT](https://raw.githubusercontent.com/aolofsson/awesome-semiconductor-startups/HEAD/LICENSE) | 71 |
 | [backblaze-labs/awesome-video-generation](https://github.com/backblaze-labs/awesome-video-generation) | [CC0 1.0](https://raw.githubusercontent.com/backblaze-labs/awesome-video-generation/HEAD/LICENSE) | 68 |
 | [ikaijua/Awesome-AITools](https://github.com/ikaijua/Awesome-AITools) | [CC BY 4.0](https://raw.githubusercontent.com/ikaijua/Awesome-AITools/HEAD/LICENSE) | 66 |
 | [jianzhnie/awesome-text-to-video](https://github.com/jianzhnie/awesome-text-to-video) | [Apache 2.0](https://raw.githubusercontent.com/jianzhnie/awesome-text-to-video/HEAD/LICENSE) | 61 |
-| [gglin001/AIChips](https://github.com/gglin001/AIChips) | [CC0 1.0](https://raw.githubusercontent.com/gglin001/AIChips/HEAD/LICENSE) | 55 |
+| [gglin001/AIChips](https://github.com/gglin001/AIChips) | [CC0 1.0](https://raw.githubusercontent.com/gglin001/AIChips/HEAD/LICENSE) | 57 |
 | [tensorchord/Awesome-LLMOps](https://github.com/tensorchord/Awesome-LLMOps) | [CC0 1.0](https://raw.githubusercontent.com/tensorchord/Awesome-LLMOps/HEAD/LICENSE) | 43 |
-| [jmedia65/awesome-ai-marketing](https://github.com/jmedia65/awesome-ai-marketing) | [MIT](https://raw.githubusercontent.com/jmedia65/awesome-ai-marketing/HEAD/LICENSE) | 38 |
+| [jmedia65/awesome-ai-marketing](https://github.com/jmedia65/awesome-ai-marketing) | [MIT](https://raw.githubusercontent.com/jmedia65/awesome-ai-marketing/HEAD/LICENSE) | 39 |
 | [yzfly/awesome-voice-agents](https://github.com/yzfly/awesome-voice-agents) | [CC0 1.0](https://raw.githubusercontent.com/yzfly/awesome-voice-agents/HEAD/LICENSE) | 35 |
 | [mahimairaja/voiceai](https://github.com/mahimairaja/voiceai) | [MIT](https://raw.githubusercontent.com/mahimairaja/voiceai/HEAD/LICENSE) | 25 |
 | [alternbits/awesome-ai-marketing](https://github.com/alternbits/awesome-ai-marketing) | [MIT](https://raw.githubusercontent.com/alternbits/awesome-ai-marketing/HEAD/LICENSE) | 23 |

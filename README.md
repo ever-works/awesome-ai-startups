@@ -9,38 +9,38 @@ Website: [aistartups.ever.works](https://aistartups.ever.works)
 This directory is built and maintained with the [Ever Works](https://ever.works) platform. Its data lives in [awesome-ai-startups-data](https://github.com/ever-works/awesome-ai-startups-data).
 
 
-> **4,630 items in 29 categories.** The full list is too large for one GitHub page, so each category has its own page. You can also browse and search everything on [aistartups.ever.works](https://aistartups.ever.works).
+> **4,682 items in 29 categories.** The full list is too large for one GitHub page, so each category has its own page. You can also browse and search everything on [aistartups.ever.works](https://aistartups.ever.works).
 
 ## 📑 Categories
 
-- [Foundation Models & AI Labs](categories/foundation-models.md) (59)
-- [AI Video](categories/ai-video.md) (218)
-- [AI Coding & Software Development](categories/ai-coding.md) (399)
-- [AI Developer Platforms & APIs](categories/ai-developer-platforms.md) (369)
-- [AI Image Generation & Editing](categories/ai-image.md) (145)
-- [AI Infrastructure & Compute](categories/ai-infrastructure.md) (199)
-- [AI Agents & Automation](categories/ai-agents.md) (549)
+- [Foundation Models & AI Labs](categories/foundation-models.md) (60)
+- [AI Video](categories/ai-video.md) (219)
+- [AI Coding & Software Development](categories/ai-coding.md) (402)
+- [AI Developer Platforms & APIs](categories/ai-developer-platforms.md) (370)
+- [AI Image Generation & Editing](categories/ai-image.md) (148)
+- [AI Infrastructure & Compute](categories/ai-infrastructure.md) (205)
+- [AI Robotics & Autonomous Systems](categories/ai-robotics.md) (116)
+- [AI Agents & Automation](categories/ai-agents.md) (555)
 - [AI Companions & Characters](categories/ai-companions.md) (15)
-- [AI Customer Support & CX](categories/ai-customer-support.md) (143)
-- [AI for Healthcare & Life Sciences](categories/ai-healthcare.md) (163)
-- [AI for Legal](categories/ai-legal.md) (45)
-- [AI Music](categories/ai-music.md) (86)
-- [AI Productivity & Workplace](categories/ai-productivity.md) (264)
-- [AI Robotics & Autonomous Systems](categories/ai-robotics.md) (113)
-- [AI Search & Research](categories/ai-search-research.md) (59)
+- [AI Customer Support & CX](categories/ai-customer-support.md) (144)
+- [AI for Healthcare & Life Sciences](categories/ai-healthcare.md) (165)
+- [AI for Legal](categories/ai-legal.md) (46)
+- [AI Music](categories/ai-music.md) (87)
+- [AI Productivity & Workplace](categories/ai-productivity.md) (266)
+- [AI Search & Research](categories/ai-search-research.md) (60)
 - [AI Voice & Speech](categories/ai-voice-speech.md) (251)
 - [AI Writing & Content](categories/ai-writing.md) (109)
-- [AI Assistants & Chatbots](categories/ai-assistants-chatbots.md) (117)
-- [AI Data & Analytics](categories/ai-data-analytics.md) (140)
-- [AI Design & 3D](categories/ai-design.md) (95)
+- [AI Assistants & Chatbots](categories/ai-assistants-chatbots.md) (119)
+- [AI Data & Analytics](categories/ai-data-analytics.md) (144)
+- [AI Design & 3D](categories/ai-design.md) (96)
 - [AI for Education](categories/ai-education.md) (106)
-- [AI for Finance & Insurance](categories/ai-finance.md) (109)
-- [AI for HR & Recruiting](categories/ai-hr-recruiting.md) (75)
-- [AI for Marketing & SEO](categories/ai-marketing.md) (256)
-- [AI for Sales & Revenue](categories/ai-sales.md) (175)
-- [AI for Science, Industry & Climate](categories/ai-science-industry.md) (140)
-- [AI Gaming & Entertainment](categories/ai-gaming-entertainment.md) (31)
-- [AI Security, Safety & Governance](categories/ai-security.md) (119)
+- [AI for Finance & Insurance](categories/ai-finance.md) (112)
+- [AI for HR & Recruiting](categories/ai-hr-recruiting.md) (76)
+- [AI for Marketing & SEO](categories/ai-marketing.md) (260)
+- [AI for Sales & Revenue](categories/ai-sales.md) (176)
+- [AI for Science, Industry & Climate](categories/ai-science-industry.md) (142)
+- [AI Gaming & Entertainment](categories/ai-gaming-entertainment.md) (32)
+- [AI Security, Safety & Governance](categories/ai-security.md) (120)
 - [No-Code & AI App Builders](categories/no-code-ai.md) (81)
 
 ## ⭐ Featured
@@ -71,6 +71,8 @@ This directory is built and maintained with the [Ever Works](https://ever.works)
 - [Midjourney](https://www.midjourney.com) - Midjourney is an independent lab and a text-to-image tool for artistic AI image creation. ([Read more](/details/midjourney.md)) `Consumer` `North America` `United States`
 - [Groq](https://groq.com) - Groq runs a fast AI inference cloud and API for open-source models, powered by its own LPU chips. ([Read more](/details/groq.md)) `API` `Hardware` `Enterprise`
 - [Together AI](https://www.together.ai) - Together AI is a cloud for running open models, covering inference, tuning and dedicated GPU clusters. ([Read more](/details/together-ai.md)) `API` `North America` `United States`
+- [Figure](https://www.figure.ai) - Figure builds general-purpose humanoid robots, including Figure 03, which is aimed at home help and everyday work. ([Read more](/details/figure.md)) `Hardware` `Consumer`
+- [Physical Intelligence](https://www.pi.website) - Physical Intelligence develops general-purpose foundation models for robots, so one model can control different machines across many tasks. ([Read more](/details/physical-intelligence.md)) `API` `Open Source`
 - [Writer](https://writer.com) - Writer is an AI platform for enterprises, centered on an agent that handles multi-step tasks spanning business systems. ([Read more](/details/writer.md)) `B2B` `Enterprise`
 - [Character.AI](https://character.ai) - Character.AI lets people create characters and chat with them using a neural language model that replies in human-like text. ([Read more](/details/character-ai.md)) `Consumer`
 - [Sierra](https://sierra.ai) - Sierra helps businesses build AI agents that deliver more human customer experiences. ([Read more](/details/sierra.md)) `B2B` `Enterprise`
@@ -78,7 +80,6 @@ This directory is built and maintained with the [Ever Works](https://ever.works)
 - [Harvey](https://www.harvey.ai) - Harvey makes legal AI for firms and in-house teams, covering contract analysis, due diligence, compliance work and litigation. ([Read more](/details/harvey.md)) `Enterprise` `B2B`
 - [Suno](https://suno.com) - Suno generates full songs from a text prompt, with pro editing tools, so anyone can make music without an instrument. ([Read more](/details/suno.md)) `Free Plan` `Consumer` `North America` `United States`
 - [Glean](https://www.glean.com) - Glean is an enterprise AI platform that searches across a company's apps and offers an assistant and agents to find, create and automate work. ([Read more](/details/glean.md)) `Enterprise` `B2B`
-- [Figure](https://www.figure.ai) - Figure builds general-purpose humanoid robots, including Figure 03, which is aimed at home help and everyday work. ([Read more](/details/figure.md)) `Hardware` `Consumer`
 - [Perplexity](https://www.perplexity.ai) - Perplexity is an AI search engine that answers questions in natural language and supports finding and sharing information. ([Read more](/details/perplexity.md)) `Consumer`
 - [ElevenLabs](https://elevenlabs.io) - ElevenLabs offers an AI voice generator and a voice agents platform with thousands of voices in more than 90 languages. ([Read more](/details/elevenlabs.md)) `API` `Free Plan` `Consumer` `Europe` `United Kingdom`
 - [DeepL](https://www.deepl.com) - DeepL translates text, documents, speech and media with AI, for individuals, teams and developers. ([Read more](/details/deepl.md)) `API` `Enterprise`
