@@ -9,7 +9,7 @@ Website: [aistartups.ever.works](https://aistartups.ever.works)
 This directory is built and maintained with the [Ever Works](https://ever.works) platform. Its data lives in [awesome-ai-startups-data](https://github.com/ever-works/awesome-ai-startups-data).
 
 
-> **4,701 items in 29 categories.** The full list is too large for one GitHub page, so each category has its own page. You can also browse and search everything on [aistartups.ever.works](https://aistartups.ever.works).
+> **4,702 items in 29 categories.** The full list is too large for one GitHub page, so each category has its own page. You can also browse and search everything on [aistartups.ever.works](https://aistartups.ever.works).
 
 ## 📑 Categories
 
@@ -39,7 +39,7 @@ This directory is built and maintained with the [Ever Works](https://ever.works)
 - [AI for Marketing & SEO](categories/ai-marketing.md) (262)
 - [AI for Sales & Revenue](categories/ai-sales.md) (177)
 - [AI for Science, Industry & Climate](categories/ai-science-industry.md) (142)
-- [AI Gaming & Entertainment](categories/ai-gaming-entertainment.md) (35)
+- [AI Gaming & Entertainment](categories/ai-gaming-entertainment.md) (36)
 - [AI Security, Safety & Governance](categories/ai-security.md) (120)
 - [No-Code & AI App Builders](categories/no-code-ai.md) (81)
 
