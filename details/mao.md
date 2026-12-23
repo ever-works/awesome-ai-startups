@@ -1,6 +1,6 @@
 ## Overview
 
-An orchestrator agent can coordinate them as a team. It runs on macOS, Windows and Linux and can be tried free.
+An orchestrator agent can coordinate them as a team. It runs on macOS, Windows and Linux. There is no free plan: after a 7-day free trial, it is a one-time purchase of $20 (less in some countries).
 
 ## Highlights
 

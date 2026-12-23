@@ -214,7 +214,7 @@
 - [Mage](https://usemage.ai) - Mage generates full-stack web apps from a natural-language prompt, using GPT and the Wasp framework with React, Node.js and Prisma. ([Read more](../details/mage.md))
 - [Magic](https://magic.dev) - Magic builds frontier code models that automate software work and AI research, as a route toward safe AGI. ([Read more](../details/magic.md)) `Enterprise`
 - [Magnence](https://magnence.com) - Magnence builds software products for clients through AI-accelerated engineering and modern design. ([Read more](../details/magnence.md)) `B2B` `Asia` `India`
-- [MAO](https://trymao.dev) - MAO is a desktop canvas that hosts agents such as Grok, Gemini CLI, Codex and Claude Code as linked terminals that hand tasks to each other. ([Read more](../details/mao.md)) `Free Plan`
+- [MAO](https://trymao.dev) - MAO is a desktop canvas that hosts agents such as Grok, Gemini CLI, Codex and Claude Code as linked terminals that hand tasks to each other. ([Read more](../details/mao.md))
 - [MashuPack](https://mashupack.com) - MashuPack gathers chosen files or subsystems of a local repository into a single tidy text file to paste into ChatGPT, Claude or Gemini. ([Read more](../details/mashupack.md)) `Consumer`
 - [MemClaw](https://memclaw.me) - MemClaw gives AI coding agents lasting memory for each project, kept in separate workspaces, and a web dashboard for reviewing context. ([Read more](../details/memclaw.md)) `Open Source` `Free Plan`
 - [Mentor](https://mentor.enterprisedna.co) - Mentor, by Enterprise DNA, is an AI toolset with advisors, explainers, debuggers and code generators, along with chat and research agents. ([Read more](../details/mentor.md)) `Consumer`
