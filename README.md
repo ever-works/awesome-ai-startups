@@ -9,7 +9,7 @@ Website: [aistartups.ever.works](https://aistartups.ever.works)
 This directory is built and maintained with the [Ever Works](https://ever.works) platform. Its data lives in [awesome-ai-startups-data](https://github.com/ever-works/awesome-ai-startups-data).
 
 
-> **4,712 items in 29 categories.** The full list is too large for one GitHub page, so each category has its own page. You can also browse and search everything on [aistartups.ever.works](https://aistartups.ever.works).
+> **4,714 items in 29 categories.** The full list is too large for one GitHub page, so each category has its own page. You can also browse and search everything on [aistartups.ever.works](https://aistartups.ever.works).
 
 ## 📑 Categories
 
@@ -18,10 +18,10 @@ This directory is built and maintained with the [Ever Works](https://ever.works)
 - [AI Coding & Software Development](categories/ai-coding.md) (402)
 - [AI Developer Platforms & APIs](categories/ai-developer-platforms.md) (370)
 - [AI Image Generation & Editing](categories/ai-image.md) (151)
-- [AI Infrastructure & Compute](categories/ai-infrastructure.md) (206)
+- [AI Infrastructure & Compute](categories/ai-infrastructure.md) (207)
 - [AI Robotics & Autonomous Systems](categories/ai-robotics.md) (116)
 - [AI Agents & Automation](categories/ai-agents.md) (556)
-- [AI Companions & Characters](categories/ai-companions.md) (15)
+- [AI Companions & Characters](categories/ai-companions.md) (16)
 - [AI Customer Support & CX](categories/ai-customer-support.md) (144)
 - [AI for Healthcare & Life Sciences](categories/ai-healthcare.md) (165)
 - [AI for Legal](categories/ai-legal.md) (46)
