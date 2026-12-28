@@ -9,15 +9,15 @@ Website: [aistartups.ever.works](https://aistartups.ever.works)
 This directory is built and maintained with the [Ever Works](https://ever.works) platform. Its data lives in [awesome-ai-startups-data](https://github.com/ever-works/awesome-ai-startups-data).
 
 
-> **4,714 items in 29 categories.** The full list is too large for one GitHub page, so each category has its own page. You can also browse and search everything on [aistartups.ever.works](https://aistartups.ever.works).
+> **4,719 items in 29 categories.** The full list is too large for one GitHub page, so each category has its own page. You can also browse and search everything on [aistartups.ever.works](https://aistartups.ever.works).
 
 ## 📑 Categories
 
 - [Foundation Models & AI Labs](categories/foundation-models.md) (60)
-- [AI Video](categories/ai-video.md) (228)
+- [AI Video](categories/ai-video.md) (231)
 - [AI Coding & Software Development](categories/ai-coding.md) (402)
 - [AI Developer Platforms & APIs](categories/ai-developer-platforms.md) (370)
-- [AI Image Generation & Editing](categories/ai-image.md) (151)
+- [AI Image Generation & Editing](categories/ai-image.md) (152)
 - [AI Infrastructure & Compute](categories/ai-infrastructure.md) (207)
 - [AI Robotics & Autonomous Systems](categories/ai-robotics.md) (116)
 - [AI Agents & Automation](categories/ai-agents.md) (556)
@@ -32,7 +32,7 @@ This directory is built and maintained with the [Ever Works](https://ever.works)
 - [AI Writing & Content](categories/ai-writing.md) (109)
 - [AI Assistants & Chatbots](categories/ai-assistants-chatbots.md) (119)
 - [AI Data & Analytics](categories/ai-data-analytics.md) (144)
-- [AI Design & 3D](categories/ai-design.md) (98)
+- [AI Design & 3D](categories/ai-design.md) (99)
 - [AI for Education](categories/ai-education.md) (106)
 - [AI for Finance & Insurance](categories/ai-finance.md) (112)
 - [AI for HR & Recruiting](categories/ai-hr-recruiting.md) (76)
